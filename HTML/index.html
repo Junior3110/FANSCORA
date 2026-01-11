@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fans Cora Colombia — Boletas, parches y experiencias</title>
+  <meta name="description" content="Fans Cora: comunidad colombiana para comprar y vender boletas, organizar parches y coordinar viajes a conciertos. Únete y consigue tu entrada segura.">
+  <meta property="og:title" content="Fans Cora Colombia — Boletas y Experiencias">
+  <meta property="og:description" content="Comunidad para comprar/vender boletas y organizar parches en conciertos.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/assets/og-image.jpg">
+
+  <!-- Fuente juvenil y moderna -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/FANSCORA/CSS/style.css">
+  <script defer src="/FANSCORA/JAVASCRIPT/script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="Fans Cora Colombia">Fans Cora</a>
+
+      <button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false" aria-label="Abrir menú">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" role="navigation" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#about">Quiénes somos</a></li>
+          <li><a href="#services">Servicios</a></li>
+          <li><a href="#market">Compra / Venta</a></li>
+          <li><a href="#contact">Pedir boletas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" role="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-left">
+        <h1 id="hero-title" class="glow-title">Tu parche para vivir el concierto que más quieres</h1>
+        <p class="hero-sub">En Fans Cora conectamos fans, conseguimos boletas seguras y armamos experiencias para que no vayas solo. Aquí está tu gente.</p>
+
+        <div class="hero-ctas">
+          <a class="btn-primary" href="#contact">Pedir boletas</a>
+          <a class="btn-outline" href="#market">Ver boletas</a>
+        </div>
+
+        <ul class="hero-stats" aria-hidden="true">
+          <li><strong>+36k</strong> seguidores</li>
+          <li><strong>Transacciones seguras</strong></li>
+          <li><strong>Soporte rápido</strong> IG / WhatsApp</li>
+        </ul>
+      </div>
+
+      <div class="hero-right" aria-hidden="true">
+        <!-- Ilustración decorativa (sustituir por asset real y optimizado) -->
+        <picture>
+          <source srcset="/assets/hero-420.webp" media="(min-width:420px)">
+          <img src="/assets/hero-320.webp" alt="" loading="lazy">
+        </picture>
+        <!-- forma decorativa -->
+        <svg class="hero-wave" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+          <path d="M0,100 C200,10 600,190 800,100 L800,200 L0,200 Z" fill="url(#g)"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="about" class="about container reveal" aria-labelledby="about-title">
+      <h2 id="about-title">¿Qué es Fans Cora?</h2>
+      <p>Fans Cora es una comunidad colombiana que ayuda a fans a comprar y vender boletas, crear parches en conciertos y coordinar viajes. Nuestra misión es simple: que vivas la música con tu gente.</p>
+    </section>
+
+    <section id="services" class="services container reveal" aria-labelledby="services-title">
+      <h2 id="services-title">Servicios</h2>
+      <div class="services-grid">
+        <article class="service-card" aria-labelledby="s1">
+          <div class="icon" aria-hidden="true">🎟️</div>
+          <h3 id="s1">Compra y venta segura</h3>
+          <p>Moderamos anuncios y recomendamos métodos de pago para reducir riesgos. Tu tranquilidad es primero.</p>
+        </article>
+
+        <article class="service-card" aria-labelledby="s2">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3 id="s2">Parches y meetups</h3>
+          <p>Nos juntamos antes y después de los conciertos para compartir la experiencia con otros fans.</p>
+        </article>
+
+        <article class="service-card" aria-labelledby="s3">
+          <div class="icon" aria-hidden="true">🚍</div>
+          <h3 id="s3">Tours y hospedaje</h3>
+          <p>Coordinamos hospedaje compartido y planes para fans que viajan a otros eventos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="market" class="market container reveal" aria-labelledby="market-title">
+      <h2 id="market-title">Boletas disponibles</h2>
+      <p class="muted">Listado moderado por la comunidad. Si te interesa alguna, presiona "Preguntar" y te ayudamos.</p>
+
+      <ul class="tickets-list" aria-live="polite">
+        <li class="ticket">
+          <div class="ticket-left">
+            <strong>Maluma — Bogotá</strong>
+            <span class="ticket-meta">Platea B • 2 boletas • Ref: MC-120</span>
+          </div>
+          <div class="ticket-actions">
+            <button class="btn-ghost" data-ref="MC-120" data-action="inquire">Preguntar</button>
+          </div>
+        </li>
+
+        <li class="ticket">
+          <div class="ticket-left">
+            <strong>Dua Lipa — Medellín</strong>
+            <span class="ticket-meta">Pista • 1 boleta • Ref: DL-223</span>
+          </div>
+          <div class="ticket-actions">
+            <button class="btn-ghost" data-ref="DL-223" data-action="inquire">Preguntar</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact" class="contact container reveal" aria-labelledby="contact-title">
+      <h2 id="contact-title">Pedir boletas</h2>
+      <p>Cuéntanos qué necesitas y te contactamos por el medio que prefieras.</p>
+
+      <form class="contact-form" action="/api/inquiry" method="post" novalidate aria-describedby="form-desc">
+        <p id="form-desc" class="sr-only">Formulario para solicitar boletas. Campos obligatorios: nombre, medio de contacto, handle/teléfono.</p>
+
+        <label for="name">Nombre completo *</label>
+        <input id="name" name="name" type="text" required autocomplete="name" placeholder="Tu nombre">
+
+        <label for="contact_method">Preferido para contacto *</label>
+        <select id="contact_method" name="contact_method" required>
+          <option value="">Selecciona...</option>
+          <option value="whatsapp">WhatsApp</option>
+          <option value="instagram">Instagram</option>
+          <option value="email">Correo</option>
+        </select>
+
+        <label for="handle">Cuenta / teléfono *</label>
+        <input id="handle" name="handle" type="text" required autocomplete="username" placeholder="@usuario o +57 300...">
+
+        <label for="event">Evento / Referencia</label>
+        <input id="event" name="event" type="text" placeholder="Ej. Ref: DL-223 o Dua Lipa - Medellín">
+
+        <label for="message">Mensaje (opcional)</label>
+        <textarea id="message" name="message" rows="4" placeholder="Cuántas boletas y tu presupuesto"></textarea>
+
+        <input type="hidden" name="source" value="landing-fans-cora">
+
+        <div class="form-actions">
+          <button class="btn-primary" type="submit">Enviar solicitud</button>
+          <button class="btn-secondary" type="button" id="contact-whatsapp">Contactar por WhatsApp</button>
+        </div>
+
+        <div id="form-status" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <a class="fab" href="https://wa.me/573000000000" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WhatsApp</a>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="https://instagram.com/fanscoracolombia" rel="noopener" target="_blank">Instagram</a>
+        <a href="https://facebook.com/fanscora" rel="noopener" target="_blank">Facebook</a>
+        <a href="https://youtube.com/fanscora" rel="noopener" target="_blank">YouTube</a>
+      </div>
+      <p>&copy; <span id="year"></span> Fans Cora Colombia. <small>Compra y venta moderada por la comunidad.</small></p>
+    </div>
+  </footer>
+</body>
+</html>
